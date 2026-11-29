@@ -97,6 +97,10 @@ Le `<br>` se place **à l'intérieur** du paragraphe, entre les deux lignes à s
 3. Quelle est la différence entre `<strong>` et `<b>` ? Entre `<em>` et `<i>` ?
 4. Que fait le navigateur quand il rencontre plusieurs espaces ou retours à la ligne dans le code ?
 
+## Reponses aux question de comprehension
+
+1. 
+
 ## Lien avec le brief PlantEvo
 
 Vos pages sur les végétaux auront des titres, des sous-titres et des noms scientifiques (*Marchantia*, *Pteridium aquilinum*…). Le critère de performance « Structure et utilisation efficace des balises » sera évalué : une hiérarchie de titres propre fait la différence.
